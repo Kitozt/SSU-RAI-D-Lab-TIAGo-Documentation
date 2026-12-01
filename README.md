@@ -10,4 +10,4 @@ I worked on integrating environmental recognition with the robot's navigation sy
 
 The project also involved using Gazebo for simulation and RViz for visualizing robot navigation and testing. One of the main challenges was learning how the different ROS 2 components worked together and troubleshooting issues when the robot didn't behave as expected.
 
-Technologies: ROS 2, Python, Linux, Gazebo, RViz, AprilTags
+**Technologies:** ROS 2, Python, Linux, Gazebo, RViz, AprilTags
