@@ -1,6 +1,6 @@
 # Context-Aware Robot Navigation | ROS 2 & Python
 
-# Context-Aware Navigation for Robots in University Settings
+Context-Aware Navigation for Robots in University Settings
 
 # **Undergraduate Robotics Research | Sonoma State University**
 
